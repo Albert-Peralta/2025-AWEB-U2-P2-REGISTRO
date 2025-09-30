@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="color">
+
+    <form action="pagina2.html" >
+      <table class="borde">
+        <thead>
+            <tr>
+                <th class="borde" colspan="5"><h1>Reserva Habitación</h1></th>
+            </tr>
+        </thead>
+
+
+        <tbody>
+            <tr>
+                <th colspan="5" class="bordeabajo">Datos Personales</th>
+            </tr> 
+            <tr>                                    
+            <td>
+                <label for="inputName">Nombre(s): </label><br>
+            <input type="text" name="inputName" id="inputName" placeholder="Alberto" size="30" maxlength="15" required>
+            </td>
+
+            <td>
+                <label for="inputApellido">Apellidos: </label><br>
+            <input type="text" name="inputApellido" id="inputApellido" placeholder="Peralta Fuentes" size="30" maxlength="15" required>
+            </td>
+
+            <td>
+                <label for="inputDire">Direccion: </label><br>
+            <input type="text" name="inputDire" id="inputDire" placeholder="Emilanio Zapata" size="30" maxlength="25" required>
+            </td>
+
+            <td>
+                <label for="inputCale">Calle: </label><br>
+            <input type="text" name="inputCale" id="inputCale" placeholder="America Central" size="30" maxlength="20" required>
+            </td>
+
+            <td>
+                <label for="inputNumCalle">Numero: </label><br>
+            <input type="number" name="inputNumCalle" id="inputNumCalle" placeholder="43" size="40">
+            </td>                                                   
+            </tr>
+            <tr>                
+            <td class="espacio">
+                <label for="inputCol">Colonia: </label><br>
+            <input type="text" name="inputCol" id="inputCol" placeholder="Cuautemoc" size="30" maxlength="15" maxlength="20" required>
+            </td>
+
+            <td>
+                <label for="inputRfc">RFC</label><br>
+                <input type="text" name="inputRfc" id="inputRfc" size="30" class="mayusculas" placeholder="PEGL950314AB1" maxlength="13" required>
+            </td>
+
+            <td  class="espacio">
+                <label for="inputEstado">Estado: </label><br>
+            <input type="text" name="inputEstado" id="inputEstado" placeholder="Morelos" size="30" maxlength="20" required>
+            </td>
+
+            <td  class="espacio">
+                <label for="inputIdioma">Idioma: </label><br>
+            <input type="text" name="inputIdioma" id="inputIdioma" placeholder="Español" size="30" maxlength="20" required>
+            </td>
+
+            <td  class="espacio">
+                <label for="inputCP">Codigo Postal: </label><br>
+            <input type="number" name="inputCP" id="inputCP" placeholder="62790" size="30" required>
+            </td>
+            </tr>
+            <tr><td></td></tr>
+  
+            
+
+            <!-- ----------------------------------------------------------- -->
+
+            <tr>
+                <th colspan="5" class="bordeabajo">Datos Del Hospedaje</th>
+            </tr>
+
+            <tr>                                    
+            <td>
+                <label for="inputFechaEntrada">Fecha de entrada: </label><br>
+            <input type="date" name="inputFechaEntrada" id="inputFechaEntrada" min="2025-09-30" size="30" required>
+            </td>
+
+            <td>
+                <label for="inputFechaSalida">Fecha de salida: </label><br>
+            <input type="date" name="inputFechaSalida" id="inputFechaSalida" min="2025-09-30" size="30" required>
+            </td>
+
+            <td>
+                <label for="SelectHabitacion">Tipo de habitacion: </label><br>
+                <select name="SelectHabitacion" id="SelectHabitacion">
+                    <optgroup label="Habitación">
+                    <option value="Simple">Simple</option>
+                    <option value="Duplex">Duplex</option>
+                    <option value="Premium">Premium</option>
+                    </optgroup>
+                </select>
+            </td>
+
+            <td>
+                <label for="SelectCama">Tipo de Cama: </label><br>
+                <select name="SelectCama" id="SelectCama">
+                    <optgroup label="Cama">
+                    <option value="Matrimonial">Matrimonial</option>
+                    <option value="King">King</option>
+                    <option value="Queen">Queen</option>
+                    </optgroup>
+                    
+                </select>
+            </td>
+
+            <td>
+                <label for="inputCantidadPersonas">Cantidad de personas: </label><br>
+            <input type="number" name="inputCantidadPersonas" id="inputCantidadPersonas" min="1" max="5" placeholder="1" size="30" required>
+            </td>                                                   
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="inputContacto">Telefono de contacto</label><br>
+                    <input type="number" name="inputContacto" id="inputContacto" placeholder="777 123 45 67" size="30" required>
+                </td>
+            </tr>  
+
+        </tbody>
+
+
+        <tfoot>
+            <tr>
+                <td colspan="5">
+                    <input type="submit" name="submitEnviar" id="submitEnviar" value="Enviar">
+                </td>
+            </tr>
+
+        </tfoot>
+        
+      </table>
+    </form>
+    
+</body>
+</html>
